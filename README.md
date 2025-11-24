@@ -2,7 +2,6 @@
 Breast Cancer Classification using K-Nearest Neighbors (KNN) and PCA for dimensionality reduction. Includes complete EDA, visualizations, PCA 3D plot, and accuracy comparison before and after PCA.
 
 🧬 Breast Cancer Classification using KNN & PCA
-# Breast Cancer Classification using KNN & PCA
 
 This project uses the **Breast Cancer Wisconsin Dataset** to classify tumors as **malignant** or **benign** using **K-Nearest Neighbors (KNN)** and **Principal Component Analysis (PCA)** for dimensionality reduction.
 
